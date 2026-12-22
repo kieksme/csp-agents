@@ -49,6 +49,10 @@ Commits folgen [Conventional Commits](https://www.conventionalcommits.org/), Rel
 
 Für Claude und Codex gibt es nach aktuellem Stand keinen dokumentierten Install-Deeplink. Die READMEs nennen dort Befehl bzw. Snippet zum Kopieren, statt ein URL-Schema zu raten.
 
+## Lizenz
+
+GPL-3.0, siehe [LICENSE](LICENSE).
+
 ## Sicherheit
 
 Keine Secrets, Tokens, Webhook-URLs oder echten Telefonnummern ins Repo. Konfiguration läuft über Umgebungsvariablen und das Secret-Management der Zielplattform.
