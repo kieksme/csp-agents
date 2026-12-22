@@ -1,0 +1,12 @@
+{
+  "name": "csp-agents",
+  "owner": { "name": "André Lademann" },
+  "metadata": { "description": "Plugins, Agents und Skills für Claude und Codex (CSP/Thinkport)" },
+  "plugins": [
+    {
+      "name": "it-issue-report",
+      "source": "./plugins/it-issue-report",
+      "description": "IT-Probleme bei der internen IT melden (Skybridge MCP App)"
+    }
+  ]
+}
