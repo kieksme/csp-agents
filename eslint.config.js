@@ -4,7 +4,16 @@ import prettier from "eslint-config-prettier";
 import tseslint from "typescript-eslint";
 
 export default tseslint.config(
-  { ignores: ["**/dist/**", "**/.skybridge/**", "**/node_modules/**", ".claude/**", ".agents/**"] },
+  {
+    ignores: [
+      "**/dist/**",
+      "**/.skybridge/**",
+      "**/.vercel/**",
+      "**/node_modules/**",
+      ".claude/**",
+      ".agents/**",
+    ],
+  },
   js.configs.recommended,
   ...tseslint.configs.recommended,
   { languageOptions: { globals: { ...globals.node, ...globals.browser } } },
