@@ -1,0 +1,19 @@
+{
+  "name": "@csp-agents/install-links",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Erzeugt One-Click-Install-Links und Install-Befehle für MCP-Apps (Cursor, VS Code, Claude, Codex)",
+  "type": "module",
+  "scripts": {
+    "generate": "tsx src/cli.ts",
+    "check": "tsx src/cli.ts --check",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0",
+    "vitest": "^4.1.0"
+  }
+}

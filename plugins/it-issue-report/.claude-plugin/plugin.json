@@ -1,0 +1,8 @@
+{
+  "name": "it-issue-report",
+  "version": "0.1.0",
+  "description": "IT-Probleme und -Bedarfe bei der internen IT (Thinkport) direkt aus Claude melden – Formular wird aus dem Chat-Kontext vorbefüllt.",
+  "author": { "name": "André Lademann" },
+  "license": "MIT",
+  "keywords": ["mcp", "it-support", "skybridge", "alpic"]
+}

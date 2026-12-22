@@ -1,0 +1,8 @@
+pnpm-lock.yaml
+.claude/
+.agents/
+skills-lock.json
+CHANGELOG.md
+**/dist/
+**/.vercel/
+**/.skybridge/

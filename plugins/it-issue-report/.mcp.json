@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "it-issue-report": {
+      "type": "http",
+      "url": "https://it-issue-report-e8ce6f91.alpic.live/mcp"
+    }
+  }
+}
