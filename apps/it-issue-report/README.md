@@ -96,6 +96,13 @@ Details und Annahmen: siehe [SPEC.md](SPEC.md). Secrets nie ins Repository, sond
 - Logs enthalten nur Event, ID und Status, nie Ticket-Inhalt oder Kontaktdaten.
 - Das Rate-Limit und die Duplikat-Erkennung leben im Arbeitsspeicher. Bei mehreren Instanzen gilt beides pro Instanz; dann ist ein gemeinsamer Store (z. B. Redis) nötig.
 
+## Container-Image (Betrieb im Cluster)
+
+Der Workflow `.github/workflows/image.yml` baut bei jedem Push auf `main`, der die App betrifft, das Image
+`ghcr.io/kieksme/it-issue-report:sha-<commit>` und schreibt den Digest in die Job-Zusammenfassung. Das Cluster-Repo
+pinnt das Image per Digest. Das Paket bleibt privat, gelesen wird es mit dem bestehenden Pull-Secret `ghcr-read`.
+Die App läuft dort als Sidecar des Chat-Pods und ist per `MCP_STATIC_TOKEN` abgesichert (siehe Abschnitt Sicherheit).
+
 ## Absicherung (Entra ID)
 
 Warum OAuth und kein IP-Allowlisting: Die Requests des Claude-/ChatGPT-Connectors kommen von Anthropic- bzw. OpenAI-Servern, nicht aus Thinkports Netz. Eine Allowlist würde den Connector aussperren oder wäre wirkungslos.
