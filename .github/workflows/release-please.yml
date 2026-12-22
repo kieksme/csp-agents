@@ -11,5 +11,8 @@ jobs:
     steps:
       - uses: googleapis/release-please-action@v4
         with:
+          # Optional: GitHub-App-Token oder PAT als Secret RELEASE_PLEASE_TOKEN. PRs, die mit dem
+          # Standard-GITHUB_TOKEN entstehen, starten keine CI-Checks.
+          token: ${{ secrets.RELEASE_PLEASE_TOKEN || secrets.GITHUB_TOKEN }}
           config-file: release-please-config.json
           manifest-file: .release-please-manifest.json
