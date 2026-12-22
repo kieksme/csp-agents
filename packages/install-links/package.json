@@ -1,6 +1,6 @@
 {
   "name": "@csp-agents/install-links",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "private": true,
   "description": "Erzeugt One-Click-Install-Links und Install-Befehle für MCP-Apps (Cursor, VS Code, Claude, Codex)",
   "type": "module",
