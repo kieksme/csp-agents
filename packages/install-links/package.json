@@ -15,5 +15,6 @@
     "tsx": "^4.20.0",
     "typescript": "^5.9.0",
     "vitest": "^4.1.0"
-  }
+  },
+  "license": "GPL-3.0-only"
 }

@@ -1,6 +1,6 @@
 {
   "name": "@csp-agents/it-issue-report",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "private": true,
   "description": "IT-Problem melden: Skybridge MCP App (Thinkport)",
   "type": "module",
@@ -47,5 +47,6 @@
   },
   "files": [
     "dist"
-  ]
+  ],
+  "license": "GPL-3.0-only"
 }
