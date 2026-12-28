@@ -56,3 +56,7 @@ GPL-3.0, siehe [LICENSE](LICENSE).
 ## Sicherheit
 
 Keine Secrets, Tokens, Webhook-URLs oder echten Telefonnummern ins Repo. Konfiguration läuft über Umgebungsvariablen und das Secret-Management der Zielplattform.
+
+## GitHub-Actions-Runner
+
+Die Workflows verwenden die Organisationsgruppe `homelab-public` für CI, Builds und Releases. Die Gruppe stellt den Homelab-Runner `runner-kieksme` bereit und ist auch für öffentliche Repositories vorgesehen. Bereits getrennte interne Deploy-Jobs bleiben auf `homelab-private`; öffentliche PR-Jobs werden dieser privaten Gruppe nicht zugeordnet. Ein verfügbarer Runner in der jeweiligen Gruppe ist Voraussetzung für die Ausführung.
